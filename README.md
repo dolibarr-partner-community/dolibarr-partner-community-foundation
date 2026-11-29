@@ -26,8 +26,8 @@ Dolibarr Partner Community complements the historical Dolibarr association by mo
 
 The ecosystem operates across three complementary domains:
 - **`.org`** (`dolibarr-partner-community.org`) — Community, cooperation, and shared open-source projects.
-- **`.fr`** (`dolibarr-partner-community.fr`) — French-speaking ecosystem and local presence.
-- **`.com`** (`dolibarr-partner-community.com`) — Shared services and commercial offerings for GIE members.
+- **`.fr`** (`dolibarr-partner-community.fr`) — In progress French-speaking ecosystem and local presence.
+- **`.com`** (`dolibarr-partner-community.com`) — In progress Shared services and commercial offerings for GIE members.
 
 ### 2. Governance
 - **Board Independence**: Board members of *Dolibarr Partner Community* cannot simultaneously serve on the board of the historical Dolibarr association, ensuring a secondary, independent team able to provide an alternative perspective when commissions are formed.
